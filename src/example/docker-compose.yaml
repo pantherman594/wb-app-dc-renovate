@@ -5,7 +5,7 @@ services:
     shm_size: "${templateOption:shmSize}"
     mem_limit: "${templateOption:memoryLimit}"
     # This can be either a pre-existing image or built from a Dockerfile
-    image: "quay.io/jupyter/base-notebook"
+    image: "quay.io/jupyter/base-notebook@sha256:c7aa1ec2d1bef2f04bbd421a2e0430aeda5ba53763a4a63e9cd225ea94e37a9f"
     # build:
     #   context: .
     restart: always
