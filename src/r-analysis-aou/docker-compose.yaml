@@ -29,7 +29,7 @@ services:
       - apparmor:unconfined
   wondershaper:
     container_name: "wondershaper"
-    image: "us-west2-docker.pkg.dev/shared-pub-buckets-94mvrf/workbench-artifacts/app-wondershaper:latest@sha256:c6163c0af2c4661d351256973149c88090f506d4fa7a318a96a45dd9eb188a29"
+    image: "us-west2-docker.pkg.dev/shared-pub-buckets-94mvrf/workbench-artifacts/app-wondershaper:latest@sha256:8efbb49cd442f955e2271ddf9093f0dba6f05326533c36b49a141fe271cf9643"
     restart: always
     network_mode: "host"
     cap_add:
